@@ -1,6 +1,6 @@
 ## Pangle Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 7.3.1 (In progress)
 - Add Swift Package Manager (SPM) support for Pangle Unity adapter.
 - Update the minimum required Unity plugin version to 11.7.0.
 
