@@ -1,6 +1,6 @@
 ## Verve Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 1.2.0 (In progress)
 - Add Swift Package Manager (SPM) support for Verve Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
 
