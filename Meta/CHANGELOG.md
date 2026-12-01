@@ -1,6 +1,6 @@
 ## Meta Audience Network Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 3.20.3 (In progress)
 - Add Swift Package Manager (SPM) support for Meta Audience Network Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
 
