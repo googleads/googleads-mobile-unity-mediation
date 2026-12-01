@@ -1,6 +1,6 @@
 ## PubMatic Unity Mediation Plugin Changelog
 
-#### [Next Version]
+#### [Version 2.6.0 (In progress)]
 - Add Swift Package Manager (SPM) support for PubMatic Unity adapter.
 - Update the minimum required Unity plugin version to 11.7.0.
 
