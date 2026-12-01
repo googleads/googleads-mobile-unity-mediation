@@ -1,6 +1,6 @@
 ## Unity Ads Unity Mediation Plugin Changelog
 
-#### Next version
+#### Version 3.23.0 (In progress)
 - Add Swift Package Manager (SPM) support for Unity Ads Unity adapter.
 - Update the minimum required Unity plugin version to 11.7.0.
 
