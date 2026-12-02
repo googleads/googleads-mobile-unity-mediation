@@ -1,0 +1,24 @@
+{
+  "name": "com.google.ads.mobile.mediation.adsurge",
+  "version": "1.0.0",
+  "displayName": "Google Mobile Ads AdSurge Mediation",
+  "keywords": [
+    "Google",
+    "Mobile",
+    "Ads",
+    "vh-name:GoogleMobileAdsMediationAdSurge",
+    "vh-name:Google Mobile Ads AdSurge Mediation"
+  ],
+  "author": {
+    "name": "Google LLC",
+    "url": "https://github.com/googleads/googleads-mobile-unity-mediation"
+  },
+  "description": "The Google Mobile Ads mediation plugin for AdSurge package allows you to load and display ads from AdSurge using mediation, covering bidding integrations.",
+  "documentationUrl": "https://developers.google.com/admob/unity/mediation/adsurge",
+  "changelogUrl": "https://developers.google.com/admob/unity/mediation/adsurge#adsurge-unity-mediation-plugin-changelog",
+  "unity": "2022.3",
+  "unityRelease": "0f1",
+  "dependencies": {
+    "com.google.ads.mobile": "11.7.0"
+  }
+}

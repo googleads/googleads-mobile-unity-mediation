@@ -1,0 +1,24 @@
+<dependencies>
+  <androidPackages>
+    <androidPackage spec="com.google.ads.mediation:adsurge:2.0.2.0">
+      <repositories>
+        <repository>https://repo.maven.apache.org/maven2/</repository>
+        <repository>https://dl.google.com/dl/android/maven2/</repository>
+      </repositories>
+    </androidPackage>
+  </androidPackages>
+
+  <remoteSwiftPackages>
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-adsurge.git" version="2.0.200">
+      <swiftPackage name="AdSurgeAdapterTarget" replacesPod="GoogleMobileAdsMediationAdSurge,AdSurgeADN"/>
+    </remoteSwiftPackage>
+    <remoteSwiftPackage url="https://github.com/ODCFrontend/adsurge-adn-ios.git" version="2.0.2" upToNextMajor="true">
+      <swiftPackage name="AdSurgeSDK" target="All"/>
+    </remoteSwiftPackage>
+  </remoteSwiftPackages>
+
+  <iosPods>
+    <iosPod name="GoogleMobileAdsMediationAdSurge" version="2.0.2.0"/>
+    <iosPod name="AdSurgeADN" addToAllTargets="true"/>
+  </iosPods>
+</dependencies>

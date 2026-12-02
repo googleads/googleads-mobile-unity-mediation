@@ -1,0 +1,19 @@
+{
+    "name": "GoogleMobileAds.Mediation.AdSurge.iOS",
+    "rootNamespace": "",
+    "references": [
+        "GoogleMobileAds.Mediation.AdSurge.Common"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "iOS"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

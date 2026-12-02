@@ -1,0 +1,20 @@
+{
+    "name": "GoogleMobileAds.Mediation.AdSurge.Api",
+    "rootNamespace": "",
+    "references": [
+        "GoogleMobileAds.Api.Mediation",
+        "GoogleMobileAds.Mediation.AdSurge.Mediation",
+        "GoogleMobileAds.Mediation.AdSurge.Common",
+        "GoogleMobileAds.Mediation.AdSurge.Android",
+        "GoogleMobileAds.Mediation.AdSurge.iOS"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
