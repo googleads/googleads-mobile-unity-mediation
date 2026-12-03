@@ -16,7 +16,7 @@
 
 <dependencies>
   <androidPackages>
-    <androidPackage spec="com.google.ads.mediation:line:3.2.0.0">
+    <androidPackage spec="com.google.ads.mediation:line:3.2.0.1">
       <repositories>
         <repository>https://repo.maven.apache.org/maven2/</repository>
         <repository>https://dl.google.com/dl/android/maven2/</repository>
@@ -25,7 +25,7 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-line.git" version="3.1.200">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-line.git" version="3.1.201">
       <swiftPackage name="LineAdapterTarget" replacesPod="GoogleMobileAdsMediationLine"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>

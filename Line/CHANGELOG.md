@@ -1,5 +1,7 @@
 ## Line Unity Mediation Plugin Changelog
 
+#### Version 2.3.1 (In progress)
+
 #### [Version 2.3.0](https://dl.google.com/googleadmobadssdk/mediation/unity/line/LineUnityAdapter-2.3.0.zip)
 - Added Swift Package Manager (SPM) support for Line Unity adapter.
 - Updated the minimum required GMA Unity plugin version to 11.7.0.
