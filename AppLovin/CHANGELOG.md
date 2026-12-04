@@ -1,6 +1,7 @@
 ## AppLovin Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 8.8.1 (In progress)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
 - Add Swift Package Manager (SPM) support for AppLovin Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
 
