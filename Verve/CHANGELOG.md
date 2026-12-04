@@ -1,8 +1,11 @@
 ## Verve Unity Mediation Plugin Changelog
 
-#### Version 1.2.0 (In progress)
-- Add Swift Package Manager (SPM) support for Verve Unity adapter.
-- Updated the minimum required Unity plugin version to 11.7.0.
+#### [Version 1.2.0](https://dl.google.com/googleadmobadssdk/mediation/unity/verve/VerveUnityAdapter-1.2.0.zip)
+- Added Swift Package Manager (SPM) support for Verve Unity adapter.
+- Updated the minimum required GMA Unity plugin version to 11.7.0.
+- Supports [Verve Android adapter version 3.10.0.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/verve/CHANGELOG.md#version-31000).
+- Supports [Verve iOS adapter version 3.9.3.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/Verve/CHANGELOG.md#version-3930).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 1.1.3](https://dl.google.com/googleadmobadssdk/mediation/unity/verve/VerveUnityAdapter-1.1.3.zip)
 - Supports [Verve Android adapter version 3.9.3.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/verve/CHANGELOG.md#version-3930).
