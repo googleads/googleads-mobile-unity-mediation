@@ -16,7 +16,7 @@
 
 <dependencies>
   <androidPackages>
-    <androidPackage spec="com.google.ads.mediation:applovin:13.7.0.0">
+    <androidPackage spec="com.google.ads.mediation:applovin:13.7.1.0">
       <repositories>
         <repository>https://repo.maven.apache.org/maven2/</repository>
         <repository>https://dl.google.com/dl/android/maven2/</repository>
@@ -25,16 +25,11 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-applovin.git" version="13.7.000">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-applovin.git" version="13.7.100">
       <swiftPackage name="AppLovinAdapterTarget" replacesPod="GoogleMobileAdsMediationAppLovin,AppLovinSDK"/>
     </remoteSwiftPackage>
-    <remoteSwiftPackage url="https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git" version="13.7.0" upToNextMajor="true">
+    <remoteSwiftPackage url="https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git" version="13.7.1" upToNextMajor="true">
     <swiftPackage name="AppLovinSDK" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationAppLovin" version="13.7.0.0"/>
-    <iosPod name="AppLovinSDK" addToAllTargets="true"/>
-  </iosPods>
 </dependencies>
