@@ -16,7 +16,7 @@
 
 <dependencies>
   <androidPackages>
-    <androidPackage spec="com.google.ads.mediation:pangle:8.4.0.5.0">
+    <androidPackage spec="com.google.ads.mediation:pangle:8.4.0.6.0">
       <repositories>
         <repository>https://repo.maven.apache.org/maven2/</repository>
         <repository>https://dl.google.com/dl/android/maven2/</repository>
@@ -26,12 +26,8 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-pangle.git" version="8.4.00800">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-pangle.git" version="8.5.00500">
       <swiftPackage name="PangleAdapterTarget" replacesPod="GoogleMobileAdsMediationPangle"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationPangle" version="8.4.0.8.0"/>
-  </iosPods>
 </dependencies>

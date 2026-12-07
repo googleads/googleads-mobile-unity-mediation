@@ -1,5 +1,8 @@
 ## Pangle Unity Mediation Plugin Changelog
 
+#### Version 7.4.0 (In progress)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+
 #### [Version 7.3.1](https://dl.google.com/googleadmobadssdk/mediation/unity/pangle/PangleUnityAdapter-7.3.1.zip)
 - Added Swift Package Manager (SPM) support for Pangle Unity adapter.
 - Update the minimum required GMA Unity plugin version to 11.7.0.
