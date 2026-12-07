@@ -3,6 +3,7 @@
 #### Version 8.8.1 (In progress)
 - Added Swift Package Manager (SPM) support and removed CocoaPods support for the AppLovin Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 8.8.0](https://dl.google.com/googleadmobadssdk/mediation/unity/applovin/AppLovinUnityAdapter-8.8.0.zip)
 - Supports [AppLovin Android adapter version 13.7.0.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/applovin/CHANGELOG.md#version-13700).
