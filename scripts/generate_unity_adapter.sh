@@ -8,7 +8,6 @@
 #     [-version <PluginVersion>] \
 #     [-unity_version <GMASDKUnityVersion>] \
 #     [-android_adapter_version <AndroidAdapterVersion>] \
-#     [-ios_adapter_version <iOSAdapterVersion>] \
 #     [-ios_spm_adapter_version <iOSSPMAdapterVersion>] \
 #     [-android_package_name <com.google.ads.mediation.yournetwork>] \
 #     [-ios_pod_name <GoogleMobileAdsMediationYourNetwork>] \
@@ -18,7 +17,6 @@
 #   # From google3/third_party/unity/gma_sdk_mediation/scripts/
 #   ./generate_unity_adapter.sh -adapter_name MyNewAd -version 1.0.0 \
 #     -unity_version 11.0.0 -android_adapter_version 1.2.3.0 \
-#     -ios_adapter_version 1.2.3.0 \
 #     -ios_spm_adapter_version 1.2.300 \
 #     -android_package_name com.google.ads.mediation.mynewad \
 #     -ios_pod_name GoogleMobileAdsMediationMyNewAd \
@@ -34,7 +32,6 @@ adapter_name=""
 version="1.0.0"
 unity_version="11.0.0" # Default Google Mobile Ads Unity Plugin version
 android_adapter_version="a.b.c.d"
-ios_adapter_version="x.y.z.w"
 ios_spm_adapter_version="x.y.z"
 android_package_name=""
 ios_pod_name=""
@@ -59,10 +56,6 @@ while [[ "$#" -gt 0 ]]; do
       android_adapter_version="$2"
       shift 2
       ;;
-    -ios_adapter_version)
-      ios_adapter_version="$2"
-      shift 2
-      ;;
     -ios_spm_adapter_version)
       ios_spm_adapter_version="$2"
       shift 2
@@ -81,7 +74,7 @@ while [[ "$#" -gt 0 ]]; do
       ;;
     *)
       echo "Error: Invalid option '$1'"
-      echo "Usage: $0 -adapter_name <AdapterName> [-version <PluginVersion>] [-unity_version <GMASDKUnityVersion>] [-android_adapter_version <AndroidAdapterVersion>] [-ios_adapter_version <iOSAdapterVersion>] [-ios_spm_adapter_version <iOSSPMAdapterVersion>] [-android_package_name <com.google.ads.mediation.yournetwork>] [-ios_pod_name <GoogleMobileAdsMediationYourNetwork>] [-with_extras]"
+      echo "Usage: $0 -adapter_name <AdapterName> [-version <PluginVersion>] [-unity_version <GMASDKUnityVersion>] [-android_adapter_version <AndroidAdapterVersion>] [-ios_spm_adapter_version <iOSSPMAdapterVersion>] [-android_package_name <com.google.ads.mediation.yournetwork>] [-ios_pod_name <GoogleMobileAdsMediationYourNetwork>] [-with_extras]"
       exit 1
       ;;
   esac
@@ -89,7 +82,7 @@ done
 
 if [[ -z "$adapter_name" ]]; then
   echo "Error: -adapter_name is required."
-  echo "Usage: $0 -adapter_name <AdapterName> [-version <PluginVersion>] [-unity_version <GMASDKUnityVersion>] [-android_adapter_version <AndroidAdapterVersion>] [-ios_adapter_version <iOSAdapterVersion>] [-ios_spm_adapter_version <iOSSPMAdapterVersion>] [-android_package_name <com.google.ads.mediation.yournetwork>] [-ios_pod_name <GoogleMobileAdsMediationYourNetwork>] [-with_extras]"
+  echo "Usage: $0 -adapter_name <AdapterName> [-version <PluginVersion>] [-unity_version <GMASDKUnityVersion>] [-android_adapter_version <AndroidAdapterVersion>] [-ios_spm_adapter_version <iOSSPMAdapterVersion>] [-android_package_name <com.google.ads.mediation.yournetwork>] [-ios_pod_name <GoogleMobileAdsMediationYourNetwork>] [-with_extras]"
   exit 1
 fi
 
@@ -152,7 +145,6 @@ echo "Output directory: ${new_adapter_dir}"
 echo "Plugin Version: ${version}"
 echo "GMA Unity Plugin Version: ${unity_version}"
 echo "Android Adapter Version: ${android_adapter_version}"
-echo "iOS Adapter Version: ${ios_adapter_version}"
 echo "iOS SPM Adapter Version: ${ios_spm_adapter_version}"
 echo "Android Package Name: ${android_package_name}"
 echo "iOS Pod Name: ${ios_pod_name}"
@@ -277,7 +269,6 @@ find "${new_adapter_dir}" -type f \( -name "*.md" -o -name "*.cs" -o -name "*.xm
   -e "s/Copyright 2025 Google LLC/Copyright ${year} Google LLC/g" \
   -e "s/Copyright 2026 Google LLC/Copyright ${year} Google LLC/g" \
   -e "s/com.google.ads.mobile\": \"11.2.0\"/com.google.ads.mobile\": \"${unity_version}\"/g" \
-  -e "s/GoogleMobileAdsMediationVerve\" version=\"3.8.1.1\"/${ios_pod_name}\" version=\"${ios_adapter_version}\"/g" \
   -e "s/com.google.ads.mediation:verve:3.8.2.0/${android_package_name}:${android_adapter_version}/g" \
   -e "s/value: 'Verve'/value: '${adapter_name}'/g" \
   -e "s/verve Adapter Integration Guide/${adapter_name} Adapter Integration Guide/g" \
@@ -303,7 +294,6 @@ if [[ "$with_extras" == true ]]; then
     -e "s/Vungle/${adapter_name}/g" \
     -e "s/vungle/${adapter_name_lower_cased}/g" \
     -e "s/com.google.ads.mediation:vungle:7.7.2.0/${android_package_name}:${android_adapter_version}/g" \
-    -e "s/GoogleMobileAdsMediationVungle\" version=\"7.7.1.0\"/${ios_pod_name}\" version=\"${ios_adapter_version}\"/g" \
     -e "s/VungleUnityExtrasBuilder/${adapter_name}UnityExtrasBuilder/g" \
     -e "s/VungleUnityInterstitialExtrasBuilder/${adapter_name}UnityInterstitialExtrasBuilder/g" \
     -e "s/VungleUnityRewardedVideoExtrasBuilder/${adapter_name}UnityRewardedVideoExtrasBuilder/g" \
@@ -380,9 +370,9 @@ echo "2.  **${new_adapter_dir}/package.json:**"
 echo "    -   Verify the 'displayName' and 'description'. The description is currently generic."
 echo ""
 echo "3.  **${new_adapter_dir}/source/plugin/Assets/GoogleMobileAds/Mediation/${adapter_name}/Editor/${adapter_name}MediationDependencies.xml:**"
-echo "    -   **CRITICAL:** Update the \`androidPackage\` and \`iosPod\` \`spec\` and \`version\` attributes to match the actual dependencies for the ${adapter_name} SDK."
+echo "    -   **CRITICAL:** Update the \`androidPackage\` \`spec\` and the \`remoteSwiftPackage\` \`url\` and \`version\` attributes to match the actual dependencies for the ${adapter_name} SDK."
 echo "    -   Add any necessary repositories for Android packages. The template includes common ones, but network-specific ones might be needed."
-echo "    -   Add any additional \`iosPod\` entries if required (e.g., for the core SDK, like 'OpenWrapSDK' in PubMatic)."
+echo "    -   Add any additional \`remoteSwiftPackage\` entries if required (e.g., for the core SDK, like 'OpenWrapSDK' in PubMatic)."
 echo "    -   Update replacesPod to include the correct core SDK pod name for your network instead of HyBid."
 echo ""
 echo "4.  **C# Implementation Files:**"
