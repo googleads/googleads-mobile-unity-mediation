@@ -30,8 +30,4 @@
       <swiftPackage name="MintegralAdapterTarget" replacesPod="GoogleMobileAdsMediationMintegral"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationMintegral" version="8.1.9.0"/>
-  </iosPods>
 </dependencies>

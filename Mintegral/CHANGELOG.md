@@ -3,6 +3,7 @@
 #### [Next Version]
 - Add Swift Package Manager (SPM) support for Mintegral Unity adapter.
 - Update the minimum required Unity plugin version to 11.7.0.
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 2.3.0](https://dl.google.com/googleadmobadssdk/mediation/unity/mintegral/MintegralUnityAdapter-2.3.0.zip)
 - Supports [Mintegral Android adapter version 17.2.21.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/mintegral/CHANGELOG.md#version-172210).
