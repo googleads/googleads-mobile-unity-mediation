@@ -1,5 +1,8 @@
 ## Meta Audience Network Unity Mediation Plugin Changelog
 
+#### Next Version
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+
 #### [Version 3.20.3](https://dl.google.com/googleadmobadssdk/mediation/unity/meta/MetaAudienceNetworkUnityAdapter-3.20.3.zip)
 - Added Swift Package Manager (SPM) support for Meta Audience Network Unity adapter.
 - Updated the minimum required GMA Unity plugin version to 11.7.0.
