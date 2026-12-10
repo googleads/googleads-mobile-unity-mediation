@@ -1,5 +1,8 @@
 ## Line Unity Mediation Plugin Changelog
 
+#### Next Version
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+
 #### [Version 2.3.1](https://dl.google.com/googleadmobadssdk/mediation/unity/line/LineUnityAdapter-2.3.1.zip)
 - Supports [Line Android adapter version 3.2.0.1](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/line/CHANGELOG.md#version-3201).
 - Supports [Line iOS adapter version 3.1.2.1](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/Line/CHANGELOG.md#version-3121).
