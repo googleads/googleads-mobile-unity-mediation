@@ -32,9 +32,4 @@
       <swiftPackage name="InMobiSDK" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationInMobi" version="11.5.0.0"/>
-    <iosPod name="InMobiSDK" addToAllTargets="true"/>
-  </iosPods>
 </dependencies>
