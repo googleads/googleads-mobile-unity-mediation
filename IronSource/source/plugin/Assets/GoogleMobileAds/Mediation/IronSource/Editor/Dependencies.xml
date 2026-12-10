@@ -29,8 +29,4 @@
       <swiftPackage name="IronSourceAdapterTarget" replacesPod="GoogleMobileAdsMediationIronSource"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationIronSource" version="9.8.0.0.0"/>
-  </iosPods>
 </dependencies>

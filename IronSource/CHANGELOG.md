@@ -1,5 +1,8 @@
 ## IronSource Unity Mediation Plugin Changelog
 
+#### Next Version
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+
 #### [Version 4.10.0](https://dl.google.com/googleadmobadssdk/mediation/unity/ironsource/IronSourceUnityAdapter-4.10.0.zip)
 - Added Swift Package Manager (SPM) support for IronSource Unity adapter.
 - Updated the minimum required GMA Unity plugin version to 11.7.0.
