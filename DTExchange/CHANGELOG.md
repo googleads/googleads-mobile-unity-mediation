@@ -1,5 +1,8 @@
 ## DT Exchange Unity Mediation Plugin Changelog
 
+#### Next Version
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+
 #### [Version 3.7.1](https://dl.google.com/googleadmobadssdk/mediation/unity/dtexchange/DTExchangeUnityAdapter-3.7.1.zip)
 - Added Swift Package Manager (SPM) support for DT Exchange Unity adapter.
 - Updated the minimum required GMA Unity plugin version to 11.7.0.

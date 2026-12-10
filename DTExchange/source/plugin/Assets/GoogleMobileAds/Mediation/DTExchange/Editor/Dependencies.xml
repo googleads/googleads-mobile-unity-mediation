@@ -29,8 +29,4 @@
       <swiftPackage name="DTExchangeAdapterTarget" replacesPod="GoogleMobileAdsMediationFyber"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationFyber" version="8.5.2.0"/>
-  </iosPods>
 </dependencies>
