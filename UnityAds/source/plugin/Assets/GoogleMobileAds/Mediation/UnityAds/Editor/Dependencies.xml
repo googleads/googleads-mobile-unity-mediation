@@ -39,8 +39,4 @@
       <swiftPackage name="UnityAdapterTarget" replacesPod="GoogleMobileAdsMediationUnity"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationUnity" version="4.22.0.0"/>
-  </iosPods>
 </dependencies>
