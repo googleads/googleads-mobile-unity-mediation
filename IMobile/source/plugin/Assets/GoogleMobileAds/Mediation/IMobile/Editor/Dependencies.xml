@@ -30,8 +30,4 @@
       <swiftPackage name="IMobileAdapterTarget" replacesPod="GoogleMobileAdsMediationIMobile"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationIMobile" version="2.3.4.8"/>
-  </iosPods>
 </dependencies>
