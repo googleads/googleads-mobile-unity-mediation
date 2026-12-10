@@ -33,9 +33,4 @@
       <swiftPackage name="HyBid" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationVerve" version="3.9.3.0"/>
-    <iosPod name="HyBid" addToAllTargets="true"/>
-  </iosPods>
 </dependencies>

@@ -1,5 +1,8 @@
 ## Verve Unity Mediation Plugin Changelog
 
+#### Next Version
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+
 #### [Version 1.2.0](https://dl.google.com/googleadmobadssdk/mediation/unity/verve/VerveUnityAdapter-1.2.0.zip)
 - Added Swift Package Manager (SPM) support for Verve Unity adapter.
 - Updated the minimum required GMA Unity plugin version to 11.7.0.
