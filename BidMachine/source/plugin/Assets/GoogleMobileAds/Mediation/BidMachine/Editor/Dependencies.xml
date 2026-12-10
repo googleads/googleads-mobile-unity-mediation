@@ -33,8 +33,4 @@
       <swiftPackage name="BidMachine" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationBidMachine" version="3.8.2.0"/>
-  </iosPods>
 </dependencies>

@@ -3,6 +3,7 @@
 #### Next Version
 - Add Swift Package Manager (SPM) support for BidMachine Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 1.5.3](https://dl.google.com/googleadmobadssdk/mediation/unity/bidmachine/BidMachineUnityAdapter-1.5.3.zip)
 - Supports [BidMachine Android adapter version 3.8.0.1](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/bidmachine/CHANGELOG.md#version-3801).
