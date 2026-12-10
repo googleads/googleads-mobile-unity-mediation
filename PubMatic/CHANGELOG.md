@@ -1,5 +1,8 @@
 ## PubMatic Unity Mediation Plugin Changelog
 
+#### Next Version
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+
 #### [Version 2.6.0](https://dl.google.com/googleadmobadssdk/mediation/unity/pubmatic/PubMaticUnityAdapter-2.6.0.zip)
 - Added Swift Package Manager (SPM) support for PubMatic Unity adapter.
 - Update the minimum required GMA Unity plugin version to 11.7.0.

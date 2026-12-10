@@ -33,9 +33,4 @@
       <swiftPackage name="OpenWrapSDK" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationPubMatic" version="5.6.0.0"/>
-    <iosPod name="OpenWrapSDK" addToAllTargets="true"/>
-  </iosPods>
 </dependencies>
