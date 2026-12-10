@@ -3,6 +3,7 @@
 #### Next Version
 - Add Swift Package Manager (SPM) support for Chartboost Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 4.15.2](https://dl.google.com/googleadmobadssdk/mediation/unity/chartboost/ChartboostUnityAdapter-4.15.2.zip)
 - Supports [Chartboost Android adapter version 9.14.1.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/chartboost/CHANGELOG.md#version-91410).

@@ -30,8 +30,4 @@
       <swiftPackage name="ChartboostAdapterTarget" replacesPod="GoogleMobileAdsMediationChartboost"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationChartboost" version="9.14.2.0"/>
-  </iosPods>
 </dependencies>
