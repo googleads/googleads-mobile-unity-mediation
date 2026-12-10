@@ -16,9 +16,4 @@
       <swiftPackage name="MolocoSDK" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationMoloco" version="4.12.0.0"/>
-    <iosPod name="MolocoSDKiOS" addToAllTargets="true"/>
-  </iosPods>
 </dependencies>
