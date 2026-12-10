@@ -33,9 +33,4 @@
       <swiftPackage name="MaioSDK" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
-
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationMaio" version="2.2.3.0"/>
-    <iosPod name="MaioSDK-v2" addToAllTargets="true"/>
-  </iosPods>
 </dependencies>

@@ -3,6 +3,7 @@
 #### Next Version
 - Add Swift Package Manager (SPM) support for Maio Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
+- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 3.1.11](https://dl.google.com/googleadmobadssdk/mediation/unity/maio/MaioUnityAdapter-3.1.11.zip)
 - Supports [maio Android adapter version 2.0.9.1](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/maio/CHANGELOG.md#version-2091).
