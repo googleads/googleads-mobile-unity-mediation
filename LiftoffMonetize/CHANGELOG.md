@@ -1,6 +1,6 @@
 ## Liftoff Monetize Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 5.8.1 (In progress)
 - Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 5.8.0](https://dl.google.com/googleadmobadssdk/mediation/unity/liftoffmonetize/LiftoffMonetizeUnityAdapter-5.8.0.zip)
