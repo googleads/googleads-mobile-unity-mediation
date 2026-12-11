@@ -1,6 +1,6 @@
 ## InMobi Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 5.5.0 (In progress)
 - Added Swift Package Manager (SPM) support and removed CocoaPods support. iOS dependencies are now resolved only with SPM.
 - Updated the minimum required Unity plugin version to 11.7.0.
 

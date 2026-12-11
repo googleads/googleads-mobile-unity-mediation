@@ -16,7 +16,7 @@
 
 <dependencies>
   <androidPackages>
-    <androidPackage spec="com.google.ads.mediation:inmobi:11.5.1.0">
+    <androidPackage spec="com.google.ads.mediation:inmobi:11.6.0.0">
       <repositories>
         <repository>https://repo.maven.apache.org/maven2/</repository>
         <repository>https://dl.google.com/dl/android/maven2/</repository>
@@ -25,10 +25,10 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-inmobi.git" version="11.5.000">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-inmobi.git" version="11.6.000">
       <swiftPackage name="InMobiAdapterTarget" replacesPod="GoogleMobileAdsMediationInMobi,InMobiSDK"/>
     </remoteSwiftPackage>
-    <remoteSwiftPackage url="https://github.com/InMobi/InMobiSDK-Swift-Package.git" version="11.5.0" upToNextMajor="true">
+    <remoteSwiftPackage url="https://github.com/InMobi/InMobiSDK-Swift-Package.git" version="11.6.0" upToNextMajor="true">
       <swiftPackage name="InMobiSDK" target="All"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
