@@ -16,7 +16,7 @@
 
 <dependencies>
   <androidPackages>
-    <androidPackage spec="com.google.ads.mediation:mintegral:17.2.21.0">
+    <androidPackage spec="com.google.ads.mediation:mintegral:17.2.31.0">
       <repositories>
         <repository>https://repo.maven.apache.org/maven2/</repository>
         <repository>https://dl.google.com/dl/android/maven2/</repository>
@@ -26,7 +26,7 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-mintegral.git" version="8.1.900">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-mintegral.git" version="8.2.000">
       <swiftPackage name="MintegralAdapterTarget" replacesPod="GoogleMobileAdsMediationMintegral"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>

@@ -1,6 +1,6 @@
 ## Mintegral Unity Mediation Plugin Changelog
 
-#### [Next Version]
+#### Version 2.4.0 (In progress)
 - Add Swift Package Manager (SPM) support for Mintegral Unity adapter.
 - Update the minimum required Unity plugin version to 11.7.0.
 - Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
