@@ -25,7 +25,7 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-dtexchange.git" version="8.5.200">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-dtexchange.git" version="8.5.300">
       <swiftPackage name="DTExchangeAdapterTarget" replacesPod="GoogleMobileAdsMediationFyber"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
