@@ -1,6 +1,6 @@
 ## myTarget Unity Mediation Plugin Changelog
 
-#### Next Version
+#### Version 3.45.0 (In progress)
 - Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
 
 #### [Version 3.44.0](https://dl.google.com/googleadmobadssdk/mediation/unity/mytarget/MyTargetUnityAdapter-3.44.0.zip)

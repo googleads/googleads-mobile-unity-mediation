@@ -25,7 +25,7 @@
   </androidPackages>
 
   <remoteSwiftPackages>
-    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-mytarget.git" version="5.48.000">
+    <remoteSwiftPackage url="https://github.com/googleads/googleads-mobile-ios-mediation-mytarget.git" version="5.49.000">
       <swiftPackage name="MyTargetAdapterTarget" replacesPod="GoogleMobileAdsMediationMyTarget"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
