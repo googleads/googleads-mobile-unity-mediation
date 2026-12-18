@@ -1,5 +1,11 @@
 ## Liftoff Monetize Unity Mediation Plugin Changelog
 
+#### [Version 5.8.1](https://dl.google.com/googleadmobadssdk/mediation/unity/liftoffmonetize/LiftoffMonetizeUnityAdapter-5.8.1.zip)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [Liftoff Monetize Android adapter version 7.8.1.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/liftoffmonetize/CHANGELOG.md#version-7810).
+- Supports [Liftoff Monetize iOS adapter version 7.8.0.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/LiftoffMonetize/CHANGELOG.md#version-7800).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
+
 #### [Version 5.8.0](https://dl.google.com/googleadmobadssdk/mediation/unity/liftoffmonetize/LiftoffMonetizeUnityAdapter-5.8.0.zip)
 - Added Swift Package Manager (SPM) support for Liftoff Monetize Unity adapter.
 - Updated the minimum required GMA Unity plugin version to 11.7.0.

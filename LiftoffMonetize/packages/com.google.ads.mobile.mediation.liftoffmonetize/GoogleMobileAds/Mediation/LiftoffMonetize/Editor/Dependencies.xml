@@ -33,7 +33,4 @@
     </remoteSwiftPackage>
   </remoteSwiftPackages>
 
-  <iosPods>
-    <iosPod name="GoogleMobileAdsMediationVungle" version="7.8.0.0"/>
-  </iosPods>
 </dependencies>
