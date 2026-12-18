@@ -1,7 +1,10 @@
 ## Pangle Unity Mediation Plugin Changelog
 
-#### Version 7.4.0 (In progress)
+#### [Version 7.4.0](https://dl.google.com/googleadmobadssdk/mediation/unity/pangle/PangleUnityAdapter-7.4.0.zip)
 - Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [Pangle Android adapter version 8.4.0.6.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/pangle/CHANGELOG.md#version-84060).
+- Supports [Pangle iOS adapter version 8.5.0.5.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/Pangle/CHANGELOG.md#version-85050).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 7.3.1](https://dl.google.com/googleadmobadssdk/mediation/unity/pangle/PangleUnityAdapter-7.3.1.zip)
 - Added Swift Package Manager (SPM) support for Pangle Unity adapter.
