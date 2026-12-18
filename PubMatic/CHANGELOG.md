@@ -1,7 +1,10 @@
 ## PubMatic Unity Mediation Plugin Changelog
 
-#### Version 2.7.0 (In progress)
-- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+#### [Version 2.7.0](https://dl.google.com/googleadmobadssdk/mediation/unity/pubmatic/PubMaticUnityAdapter-2.7.0.zip)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [PubMatic Android adapter version 5.6.0.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/pubmatic/CHANGELOG.md#version-5600).
+- Supports [PubMatic iOS adapter version 5.6.0.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/PubMatic/CHANGELOG.md#version-5600).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 2.6.0](https://dl.google.com/googleadmobadssdk/mediation/unity/pubmatic/PubMaticUnityAdapter-2.6.0.zip)
 - Added Swift Package Manager (SPM) support for PubMatic Unity adapter.
