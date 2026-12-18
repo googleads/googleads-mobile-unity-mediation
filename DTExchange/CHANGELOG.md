@@ -1,7 +1,10 @@
 ## DT Exchange Unity Mediation Plugin Changelog
 
-#### Version 3.7.2 (In progress)
-- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+#### [Version 3.7.2](https://dl.google.com/googleadmobadssdk/mediation/unity/dtexchange/DTExchangeUnityAdapter-3.7.2.zip)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [DT Exchange Android adapter version 8.5.1.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/dtexchange/CHANGELOG.md#version-8510).
+- Supports [DT Exchange iOS adapter version 8.5.3.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/DTExchange/CHANGELOG.md#version-8530).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 3.7.1](https://dl.google.com/googleadmobadssdk/mediation/unity/dtexchange/DTExchangeUnityAdapter-3.7.1.zip)
 - Added Swift Package Manager (SPM) support for DT Exchange Unity adapter.
