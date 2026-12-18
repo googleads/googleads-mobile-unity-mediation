@@ -1,8 +1,11 @@
 ## InMobi Unity Mediation Plugin Changelog
 
-#### Version 5.5.0 (In progress)
-- Added Swift Package Manager (SPM) support and removed CocoaPods support. iOS dependencies are now resolved only with SPM.
+#### [Version 5.5.0](https://dl.google.com/googleadmobadssdk/mediation/unity/inmobi/InMobiUnityAdapter-5.5.0.zip)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
 - Updated the minimum required Unity plugin version to 11.7.0.
+- Supports [InMobi Android adapter version 11.6.0.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/inmobi/CHANGELOG.md#version-11600).
+- Supports [InMobi iOS adapter version 11.6.0.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/InMobi/CHANGELOG.md#version-11600).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 5.4.2](https://dl.google.com/googleadmobadssdk/mediation/unity/inmobi/InMobiUnityAdapter-5.4.2.zip)
 - Supports [InMobi Android adapter version 11.5.1.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/inmobi/CHANGELOG.md#version-11510).
