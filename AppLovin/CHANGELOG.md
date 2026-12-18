@@ -1,8 +1,11 @@
 ## AppLovin Unity Mediation Plugin Changelog
 
-#### Version 8.8.1 (In progress)
+#### [Version 8.8.1](https://dl.google.com/googleadmobadssdk/mediation/unity/applovin/AppLovinUnityAdapter-8.8.1.zip)
 - Added Swift Package Manager (SPM) support and removed CocoaPods support for the AppLovin Unity adapter.
 - Updated the minimum required Unity plugin version to 11.7.0.
+- Supports [AppLovin Android adapter version 13.7.1.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/applovin/CHANGELOG.md#version-13710).
+- Supports [AppLovin iOS adapter version 13.7.1.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/AppLovin/CHANGELOG.md#version-13710).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 8.8.0](https://dl.google.com/googleadmobadssdk/mediation/unity/applovin/AppLovinUnityAdapter-8.8.0.zip)
 - Supports [AppLovin Android adapter version 13.7.0.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/applovin/CHANGELOG.md#version-13700).
