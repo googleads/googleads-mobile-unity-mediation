@@ -1,7 +1,10 @@
 ## Verve Unity Mediation Plugin Changelog
 
-#### Version 1.3.0 (In progress)
-- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+#### [Version 1.3.0](https://dl.google.com/googleadmobadssdk/mediation/unity/verve/VerveUnityAdapter-1.3.0.zip)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [Verve Android adapter version 3.10.0.1](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/verve/CHANGELOG.md#version-31001).
+- Supports [Verve iOS adapter version 3.10.0.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/Verve/CHANGELOG.md#version-31000).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 1.2.0](https://dl.google.com/googleadmobadssdk/mediation/unity/verve/VerveUnityAdapter-1.2.0.zip)
 - Added Swift Package Manager (SPM) support for Verve Unity adapter.
