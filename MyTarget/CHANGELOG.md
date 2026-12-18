@@ -1,7 +1,10 @@
 ## myTarget Unity Mediation Plugin Changelog
 
-#### Version 3.45.0 (In progress)
-- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+#### [Version 3.45.0](https://dl.google.com/googleadmobadssdk/mediation/unity/mytarget/MyTargetUnityAdapter-3.45.0.zip)
+- Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [myTarget Android adapter version 5.52.5.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/mytarget/CHANGELOG.md#version-55250).
+- Supports [myTarget iOS adapter version 5.49.0.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/MyTarget/CHANGELOG.md#version-54900).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 3.44.0](https://dl.google.com/googleadmobadssdk/mediation/unity/mytarget/MyTargetUnityAdapter-3.44.0.zip)
 - Added Swift Package Manager (SPM) support for myTarget Unity adapter.
