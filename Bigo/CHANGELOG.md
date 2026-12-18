@@ -1,7 +1,10 @@
 ## BIGO Ads SDK Unity Mediation Plugin Changelog
 
-#### Version 3.2.1 (In progress)
+#### [Version 3.2.1](https://dl.google.com/googleadmobadssdk/mediation/unity/bigo/BigoUnityAdapter-3.2.1.zip)
 - Removed CocoaPods support; iOS dependencies are now managed exclusively via Swift Package Manager (SPM).
+- Supports [BIGO Ads SDK Android adapter version 6.2.0.2](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/bigo/CHANGELOG.md#version-6202).
+- Supports [BIGO Ads SDK iOS adapter version 6.2.0.1](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/Bigo/CHANGELOG.md#version-6201).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 3.2.0](https://dl.google.com/googleadmobadssdk/mediation/unity/bigo/BigoUnityAdapter-3.2.0.zip)
 - Added Swift Package Manager (SPM) support for BIGO Ads SDK Unity adapter.
