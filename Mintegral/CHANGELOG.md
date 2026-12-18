@@ -1,9 +1,11 @@
 ## Mintegral Unity Mediation Plugin Changelog
 
-#### Version 2.4.0 (In progress)
-- Add Swift Package Manager (SPM) support for Mintegral Unity adapter.
+#### [Version 2.4.0](https://dl.google.com/googleadmobadssdk/mediation/unity/mintegral/MintegralUnityAdapter-2.4.0.zip)
+- Added Swift Package Manager (SPM) support and removed CocoaPods support for the Mintegral Unity adapter.
 - Update the minimum required Unity plugin version to 11.7.0.
-- Removed CocoaPods support. iOS dependencies are now resolved only with Swift Package Manager (SPM).
+- Supports [Mintegral Android adapter version 17.2.31.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/mintegral/CHANGELOG.md#version-172310).
+- Supports [Mintegral iOS adapter version 8.2.0.0](https://github.com/googleads/googleads-mobile-ios-mediation/blob/main/adapters/Mintegral/CHANGELOG.md#version-8200).
+- Built and tested with the Google Mobile Ads Unity Plugin version 11.7.0.
 
 #### [Version 2.3.0](https://dl.google.com/googleadmobadssdk/mediation/unity/mintegral/MintegralUnityAdapter-2.3.0.zip)
 - Supports [Mintegral Android adapter version 17.2.21.0](https://github.com/googleads/googleads-mobile-android-mediation/blob/main/ThirdPartyAdapters/mintegral/CHANGELOG.md#version-172210).
